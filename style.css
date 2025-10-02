@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+#maindiv {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px; 
+}
+
+#display {
+  width: 80%;
+  max-width: 800px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.15), 
+              -5px -5px 15px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 250px; /* flexible height */
+}
+
+#Quote {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center; /* center text */
+  padding: 10px;
+}
+
+#Quote h4 {
+  font-size: clamp(18px, 3vw, 28px);
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+
+#Quote p {
+  font-size: clamp(14px, 2vw, 18px);
+  font-style: italic;
+  margin: 0;
+}
+
+#buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+button {
+  background-color: darkgray;
+  color: black;
+  width: clamp(80px, 20%, 120px);
+  height: clamp(35px, 8vw, 45px);
+  border: 1px solid black;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: clamp(12px, 2vw, 16px);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: black;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  #display {
+    width: 95%;
+    min-height: 200px;
+    padding: 15px;
+  }
+
+  #buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
